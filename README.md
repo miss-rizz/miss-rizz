@@ -103,9 +103,9 @@ rizz:
 
 ## 📡 GITHUB STATS *(yes I do commit, I promise)*
 
-![Rizz's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rizz-sd&show_icons=true&theme=radical&hide_border=true&title_color=FF2DCA&icon_color=FFD700&text_color=00FFF7&bg_color=1a1a2e)
+![Rizz's GitHub Stats](https://github-readme-stats.vercel.app/api?username=miss-rizz&show_icons=true&theme=radical&hide_border=true&title_color=FF2DCA&icon_color=FFD700&text_color=00FFF7&bg_color=1a1a2e)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rizz-sd&layout=compact&theme=radical&hide_border=true&title_color=FF2DCA&text_color=00FFF7&bg_color=1a1a2e)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=miss-rizz&layout=compact&theme=radical&hide_border=true&title_color=FF2DCA&text_color=00FFF7&bg_color=1a1a2e)
 
 </div>
 
@@ -130,7 +130,7 @@ rizz:
 
 <br>
 
-![](https://komarev.com/ghpvc/?username=rizz-sd&color=FF2DCA&style=for-the-badge&label=VISITORS+WHO+DARED)
+![](https://komarev.com/ghpvc/?username=miss-rizz&color=FF2DCA&style=for-the-badge&label=VISITORS+WHO+DARED)
 
 *Made with 🃏 chaos, ☕ caffeine, and an unhealthy love for Harley Quinn*
 
