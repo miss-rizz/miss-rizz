@@ -50,6 +50,7 @@ rizz:
     - Java    # backend backbone. old reliable. ☕
     - Golang  # fast, clean, no drama. very unlike me. 🐹
     - Swift   # learning. slowly. chaotically. 🍎
+    - TypeScript / Rust  # shipping apps with these now 🦀
     - Claude  # mastering this one like a final boss 🤖✨
 
   currently_obsessing_over:
@@ -60,6 +61,22 @@ rizz:
   secret_weapon: self-sabotaging my own projects to rebuild them cooler ✨
   works_best_in: CHAOS 🌪️
 ```
+
+---
+
+<div align="center">
+
+## 🛠️ WHAT I'VE BEEN BUILDING
+
+</div>
+
+| PROJECT | WHAT IT DOES |
+|---------|--------------|
+| 🎙️ [**RizzScribe**](https://github.com/rizz-aifabrik/RizzScribe) | Offline dictation app (Tauri + Rust + React). Speak Hinglish, get clean English pasted at the cursor, powered by local Whisper and Ollama. A fork of Handy. |
+| ♟️ **Chess Game Review** | Browser-only chess.com-style game review. Stockfish WASM plus rule-based explanations, with no backend and no LLM. (React + TypeScript) |
+| 👁️ [**In My Face**](https://github.com/miss-rizz/in-my-face) | macOS (Swift) app that puts meeting alerts right on my screen. Built because ADHD kept making me miss meetings. |
+
+🌐 More at **[missrizz.info](https://missrizz.info)**
 
 ---
 
